@@ -1,0 +1,10 @@
+node_modules
+dist
+.world-check
+editorial-submission
+scripts
+notes.md
+*.mov
+*.mp4
+*.wav
+.DS_Store
