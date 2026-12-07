@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vercel/
+.world-check/
+editorial-submission/
+*.mov
+*.mp4
+*.wav
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+.env
+.env.*
