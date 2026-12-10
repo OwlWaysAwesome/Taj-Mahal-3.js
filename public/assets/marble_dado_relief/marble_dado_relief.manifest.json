@@ -1,0 +1,16 @@
+{
+  "id": "marble_dado_relief",
+  "source": "local",
+  "type": "texture",
+  "license": "custom",
+  "files": {
+    "diffuse": "marble_dado_relief_diff.webp",
+    "normal": "marble_dado_relief_nor_gl.webp",
+    "arm": "marble_dado_relief_arm.webp"
+  },
+  "metrics": {
+    "totalBytes": 812500,
+    "textures": 3,
+    "resolution": "640px"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "thuluth_calligraphy",
+  "source": "local",
+  "type": "texture",
+  "license": "custom",
+  "files": {
+    "diffuse": "thuluth_calligraphy_diff.webp",
+    "normal": "thuluth_calligraphy_nor_gl.webp",
+    "arm": "thuluth_calligraphy_arm.webp"
+  },
+  "metrics": {
+    "totalBytes": 631234,
+    "textures": 3,
+    "resolution": "640px"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pietra_dura_spandrel",
+  "source": "local",
+  "type": "texture",
+  "license": "custom",
+  "files": {
+    "diffuse": "pietra_dura_spandrel_diff.webp",
+    "normal": "pietra_dura_spandrel_nor_gl.webp",
+    "arm": "pietra_dura_spandrel_arm.webp"
+  },
+  "metrics": {
+    "totalBytes": 911022,
+    "textures": 3,
+    "resolution": "768px"
+  }
+}

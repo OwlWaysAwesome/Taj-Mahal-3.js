@@ -1,0 +1,16 @@
+{
+  "id": "agra_sandstone",
+  "source": "local",
+  "type": "texture",
+  "license": "custom",
+  "files": {
+    "diffuse": "agra_sandstone_diff.webp",
+    "normal": "agra_sandstone_nor_gl.webp",
+    "arm": "agra_sandstone_arm.webp"
+  },
+  "metrics": {
+    "totalBytes": 440778,
+    "textures": 3,
+    "resolution": "448px"
+  }
+}

@@ -1,0 +1,248 @@
+:root {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --pill-bg: rgba(11, 13, 18, 0.64);
+  --pill-border: rgba(255, 255, 255, 0.14);
+  --pill-text: rgba(246, 243, 237, 0.92);
+  --pill-muted: rgba(212, 206, 196, 0.68);
+  --accent: #e5c38b;
+  --accent-bg: rgba(229, 195, 139, 0.18);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0c0e14;
+  font-family: var(--font-sans);
+  color: var(--pill-text);
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+
+canvas:active {
+  cursor: grabbing;
+}
+
+.taj-hud-root {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+  transition: opacity 0.28s ease;
+}
+
+.taj-hud-root.is-hidden {
+  opacity: 0;
+}
+
+.taj-hud-root.is-hidden * {
+  pointer-events: none !important;
+}
+
+.taj-title-badge {
+  position: fixed;
+  top: 22px;
+  left: 26px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+
+.taj-title-main {
+  font-family: var(--font-serif);
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(250, 247, 240, 0.95);
+}
+
+.taj-title-sub {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(235, 224, 204, 0.72);
+}
+
+.taj-debug-card {
+  position: fixed;
+  top: 20px;
+  right: 22px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(10, 12, 17, 0.72);
+  border: 1px solid var(--pill-border);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  font-size: 11px;
+  line-height: 1.55;
+  color: var(--pill-text);
+  max-width: 340px;
+}
+
+.taj-debug-card strong {
+  color: var(--accent);
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.taj-hint {
+  position: fixed;
+  left: 50%;
+  bottom: 78px;
+  transform: translateX(-50%);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: rgba(242, 237, 228, 0.62);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55);
+  white-space: nowrap;
+}
+
+.taj-hud-pill {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: var(--pill-bg);
+  border: 1px solid var(--pill-border);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.38);
+  pointer-events: auto;
+  max-width: calc(100vw - 24px);
+}
+
+.taj-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.taj-tod-group {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  width: 144px;
+}
+
+.taj-tod-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.taj-label {
+  color: var(--pill-muted);
+}
+
+.taj-phase {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.taj-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #c98aa8 0%, #6cb2ec 35%, #e8a454 72%, #3a5488 100%);
+  outline: none;
+  cursor: pointer;
+}
+
+.taj-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #faf6ee;
+  border: 2px solid #16181f;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+.taj-divider {
+  width: 1px;
+  height: 22px;
+  background: rgba(255, 255, 255, 0.12);
+  flex-shrink: 0;
+}
+
+.taj-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--pill-muted);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  white-space: nowrap;
+}
+
+.taj-btn:hover {
+  color: var(--pill-text);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.taj-btn.is-active {
+  color: var(--accent);
+  background: var(--accent-bg);
+  border-color: rgba(229, 195, 139, 0.34);
+}
+
+.taj-btn-sm {
+  font-size: 11px;
+  padding: 5px 8px;
+}
+
+.taj-audio-btn {
+  min-width: 78px;
+}
+
+@media (max-width: 900px) {
+  .taj-hud-pill {
+    flex-wrap: wrap;
+    border-radius: 18px;
+    justify-content: center;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .taj-divider {
+    display: none;
+  }
+  .taj-hint {
+    display: none;
+  }
+}

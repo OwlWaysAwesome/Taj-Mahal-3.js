@@ -12,5 +12,4 @@ __pycache__/
 *.pyc
 .env
 .env.*
-.vercel
 .env*

@@ -1,0 +1,16 @@
+{
+  "id": "makrana_marble",
+  "source": "local",
+  "type": "texture",
+  "license": "custom",
+  "files": {
+    "diffuse": "makrana_marble_diff.webp",
+    "normal": "makrana_marble_nor_gl.webp",
+    "arm": "makrana_marble_arm.webp"
+  },
+  "metrics": {
+    "totalBytes": 929898,
+    "textures": 3,
+    "resolution": "1k"
+  }
+}

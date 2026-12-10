@@ -1,0 +1,16 @@
+{
+  "id": "foliage_canopy",
+  "source": "local",
+  "type": "texture",
+  "license": "custom",
+  "files": {
+    "diffuse": "foliage_canopy_diff.webp",
+    "normal": "foliage_canopy_nor_gl.webp",
+    "arm": "foliage_canopy_arm.webp"
+  },
+  "metrics": {
+    "totalBytes": 313338,
+    "textures": 3,
+    "resolution": "320px"
+  }
+}

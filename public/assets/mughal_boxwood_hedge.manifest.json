@@ -1,0 +1,26 @@
+{
+  "id": "mughal_boxwood_hedge",
+  "source": "local",
+  "type": "card",
+  "license": "custom",
+  "files": {
+    "card": "mughal_boxwood_hedge.webp"
+  },
+  "metrics": {
+    "totalBytes": 113142,
+    "textures": 1,
+    "resolution": "512x512"
+  },
+  "card": {
+    "width": 512,
+    "height": 512,
+    "alphaTest": 0.45,
+    "doubleSide": true,
+    "shadowMode": "alphaTest",
+    "coveragePct": 79.51,
+    "bleedPx": 14
+  },
+  "warnings": [
+    "5292 opaque pixels touch the outer 2px border; needle/leaf tips may appear clipped."
+  ]
+}
